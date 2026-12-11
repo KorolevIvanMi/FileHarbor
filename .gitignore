@@ -1,0 +1,22 @@
+# CMake build-директории
+build/
+build-*/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# артефакты IDEs и компиляторов
+.vscode/
+.idea/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+*.out
