@@ -1,6 +1,7 @@
 // параметры поиска 
 #include <cstdint>
 #include <string>
+
 struct Query{
     std::string req_extention_ = "";
     uint64_t min_size_ = 0;
