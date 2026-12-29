@@ -1,4 +1,6 @@
 // Сущность файла с методанными
+#pragma once
+
 #include <cstdint>
 #include <filesystem>
 #include <chrono>
@@ -16,16 +18,14 @@ enum class FileTypes{
 };
 
 struct FileEntry{
-    std::filesystem::path absulute_path_ = "";
+    std::filesystem::path absolute_path_ = "";
     uint64_t file_size_ = 0;
     uint64_t amount_of_hard_links_ = 0;
-    uint64_t file_has_ = 0;
+    uint64_t file_hash_ = 0;
     bool is_empty_ = false;
     FileTypes filetype_ = FileTypes::OTHER;
     std::chrono::time_point<std::chrono::system_clock> last_modify_time_;
     std::chrono::time_point<std::chrono::system_clock> created_time_;
     std::filesystem::perms permissions_;
-    std::string extention_ = "";
-
-
+    std::string extentsion_ = "";
 };  

@@ -1,4 +1,6 @@
 // параметры поиска 
+#pragma once
+
 #include <cstdint>
 #include <string>
 

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/korolevi/Projects/MyProjects/FileHarbor/build",
+  "command": "/usr/sbin/c++  -I/home/korolevi/Projects/MyProjects/FileHarbor/src -I/home/korolevi/Projects/MyProjects/FileHarbor/src/domain -I/home/korolevi/Projects/MyProjects/FileHarbor/src/interfaces -std=gnu++20 -o CMakeFiles/file_harbor.dir/src/main.cpp.o -c /home/korolevi/Projects/MyProjects/FileHarbor/src/main.cpp",
+  "file": "/home/korolevi/Projects/MyProjects/FileHarbor/src/main.cpp",
+  "output": "CMakeFiles/file_harbor.dir/src/main.cpp.o"
+}
+]

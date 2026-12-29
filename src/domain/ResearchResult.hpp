@@ -1,4 +1,6 @@
 // результаты выполнения поиска
+#pragma once
+
 #include <cstdint>
 #include <vector>
 

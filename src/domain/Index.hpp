@@ -1,4 +1,6 @@
 // итоговое хранилище для хранения файлов индексированнных
+#pragma once
+
 #include "FileEntry.hpp"
 
 #include <vector>
